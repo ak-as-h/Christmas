@@ -1,0 +1,44 @@
+:root {
+  /* Core palette (strictly per brief) */
+  --ink: #0b1a14;
+  --ink-2: #12261d;
+  --midnight: #0e1a2b;
+  --ember: #b3261e;
+  --candle: #e8b04b;
+  --snow: #f3ede2;
+  --frost: #9fb8c8;
+  --holly: #2f5d3a;
+
+  /* Alpha variants for subtle depth, borders, and glows */
+  --snow-muted: rgba(243, 237, 226, 0.72);
+  --snow-faint: rgba(243, 237, 226, 0.14);
+  --frost-muted: rgba(159, 184, 200, 0.72);
+  --frost-faint: rgba(159, 184, 200, 0.18);
+  --candle-glow: rgba(232, 176, 75, 0.35);
+  --candle-soft: rgba(232, 176, 75, 0.16);
+  --ember-glow: rgba(179, 38, 30, 0.42);
+  --ink-veil: rgba(11, 26, 20, 0.82);
+
+  /* Typography families */
+  --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-body: 'Instrument Sans Variable', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-hand: 'Caveat Variable', Georgia, cursive;
+
+  /* Spacing & layout */
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --content-max: 1440px;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+
+  /* Layer stack */
+  --z-canvas: 1;
+  --z-chapters: 10;
+  --z-snow: 30;
+  --z-grain: 40;
+  --z-header: 50;
+  --z-rail: 55;
+  --z-cursor: 80;
+  --z-preloader: 100;
+}

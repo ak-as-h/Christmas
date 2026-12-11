@@ -1,0 +1,35 @@
+.countdown {
+  display: inline-flex;
+  align-items: center;
+  color: var(--frost);
+  font-variant-numeric: tabular-nums;
+}
+
+.visual {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1.25;
+}
+
+.literal {
+  white-space: pre;
+}
+
+.digitMask {
+  display: inline-block;
+  height: 1.25em;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.digitStack {
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+}
+
+.digitCell {
+  display: block;
+  height: 1.25em;
+  line-height: 1.25em;
+}

@@ -1,0 +1,328 @@
+.section {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  z-index: 12;
+  background: transparent;
+}
+
+.reduced .gearCluster {
+  opacity: 0.25;
+}
+
+.reduced .track {
+  width: 100%;
+  height: auto;
+  flex-direction: column;
+  padding-bottom: 2rem;
+}
+
+.reduced .panel {
+  flex: none;
+  width: 100%;
+  height: auto;
+  padding: 3.5rem var(--gutter);
+}
+
+.reduced .panel:first-child {
+  padding-top: 7.5rem;
+}
+
+.reduced .conveyorBand {
+  position: relative;
+  height: 13rem;
+}
+
+.backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 12.5rem;
+  pointer-events: none;
+  overflow: hidden;
+  background: radial-gradient(circle at 35% 30%, rgba(44, 29, 18, 0.42), rgba(11, 26, 20, 0.94) 72%);
+}
+
+.beamTop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 18px;
+  background: linear-gradient(to bottom, #24160e, #160e09);
+  border-bottom: 1px solid rgba(232, 176, 75, 0.2);
+}
+
+.lampsRow {
+  position: absolute;
+  top: 14px;
+  left: 8%;
+  right: 8%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.lamp {
+  transform-origin: 50% 0%;
+}
+
+.gearCluster {
+  position: absolute;
+  right: 10%;
+  top: 16%;
+  width: 440px;
+  height: 360px;
+  opacity: 0.48;
+}
+
+.gearA,
+.gearB,
+.gearC {
+  position: absolute;
+}
+
+.gearA {
+  left: 20px;
+  top: 40px;
+}
+
+.gearB {
+  left: 196px;
+  top: 72px;
+}
+
+.gearC {
+  left: 230px;
+  top: 192px;
+}
+
+.track {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  width: 400vw;
+  height: 100vh;
+  padding-bottom: 11rem;
+  align-items: center;
+}
+
+.panel {
+  flex: 0 0 100vw;
+  height: 100%;
+  padding: clamp(5rem, 11vh, 7rem) var(--gutter) 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.4rem;
+}
+
+.kicker {
+  color: var(--frost);
+}
+
+.heading {
+  font-size: clamp(3rem, 7.5vw, 7.5rem);
+}
+
+.introCopy {
+  max-width: 32rem;
+  font-size: clamp(1.05rem, 1.4vw, 1.3rem);
+  color: var(--frost);
+}
+
+.ledger {
+  max-width: 48rem;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border: 1px solid rgba(232, 176, 75, 0.32);
+  background: rgba(18, 38, 29, 0.72);
+}
+
+.ledgerHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(232, 176, 75, 0.25);
+  color: var(--candle);
+}
+
+.ledgerRows {
+  margin: 0;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.ledgerRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px dashed var(--frost-faint);
+}
+
+.ledgerRow dt {
+  color: var(--frost);
+}
+
+.ledgerRow dd {
+  margin: 0;
+}
+
+.ledgerValue {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-variant-numeric: tabular-nums;
+  color: var(--candle);
+  line-height: 1;
+}
+
+.ledgerValueText {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
+  color: var(--snow);
+}
+
+.benchBlock {
+  max-width: 46rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.toyRoster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.toyTag {
+  min-height: 44px;
+  padding: 0.6rem 1.15rem;
+  border: 1px solid var(--frost-faint);
+  background: rgba(18, 38, 29, 0.65);
+  color: var(--snow);
+  transition:
+    border-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.toyTag:hover,
+.toyTag:focus-visible,
+.toyTagActive {
+  border-color: var(--candle);
+  color: var(--candle);
+  transform: translateY(-2px);
+}
+
+.toyReadout {
+  color: var(--candle);
+}
+
+.parcelWrap {
+  max-width: 34rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.ribbonSvg {
+  display: block;
+}
+
+.closingLine {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.4rem, 2.4vw, 2.1rem);
+  color: var(--snow);
+}
+
+.conveyorBand {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 12.5rem;
+  z-index: 4;
+}
+
+.beltSurface {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2.2rem;
+  border-top: 2px solid rgba(232, 176, 75, 0.45);
+  background: repeating-linear-gradient(
+    90deg,
+    #12261d 0,
+    #12261d 22px,
+    #0b1a14 22px,
+    #0b1a14 26px
+  );
+}
+
+.conveyorView {
+  width: 100%;
+  height: 100%;
+}
+
+.conveyorFallback {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: var(--frost);
+}
+
+@media (max-width: 768px) {
+  .section {
+    overflow: visible;
+  }
+
+  .gearCluster {
+    opacity: 0.2;
+    right: -110px;
+    top: 4%;
+  }
+
+  .track {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    padding-bottom: 2rem;
+  }
+
+  .panel {
+    flex: none;
+    width: 100%;
+    height: auto;
+    padding: 3.5rem var(--gutter);
+  }
+
+  .panel:first-child {
+    padding-top: 7.5rem;
+  }
+
+  .conveyorBand {
+    position: relative;
+    height: 26rem;
+  }
+
+  .beltSurface {
+    left: 50%;
+    right: auto;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    height: auto;
+    transform: translateX(-50%);
+    border-top: 0;
+    border-left: 2px dashed rgba(232, 176, 75, 0.35);
+  }
+}

@@ -1,0 +1,95 @@
+.trailCanvas {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-cursor);
+  pointer-events: none;
+}
+
+.dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background-color: var(--snow);
+  z-index: calc(var(--z-cursor) + 2);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 36px;
+  height: 36px;
+  margin-left: -18px;
+  margin-top: -18px;
+  border-radius: 50%;
+  border: 1px solid rgba(243, 237, 226, 0.5);
+  display: grid;
+  place-items: center;
+  z-index: calc(var(--z-cursor) + 1);
+  pointer-events: none;
+  opacity: 0;
+  transition:
+    width 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    height 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    margin 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    opacity 0.2s ease;
+}
+
+.visible {
+  opacity: 1;
+}
+
+.hasLabel {
+  width: 68px;
+  height: 68px;
+  margin-left: -34px;
+  margin-top: -34px;
+  background-color: rgba(18, 38, 29, 0.78);
+  border-color: var(--candle);
+}
+
+.snowflakeMode {
+  width: 44px;
+  height: 44px;
+  margin-left: -22px;
+  margin-top: -22px;
+  border-color: transparent;
+}
+
+.sleighMode {
+  width: 48px;
+  height: 48px;
+  margin-left: -24px;
+  margin-top: -24px;
+  border-color: var(--candle);
+  background-color: rgba(11, 26, 20, 0.7);
+}
+
+.label {
+  font-size: 0.58rem;
+  letter-spacing: 0.16em;
+  color: var(--candle);
+}
+
+.snowflake {
+  animation: spinFlake 8s linear infinite;
+}
+
+@keyframes spinFlake {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

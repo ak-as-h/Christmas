@@ -1,0 +1,6 @@
+.snowCanvas {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-snow);
+  pointer-events: none;
+}

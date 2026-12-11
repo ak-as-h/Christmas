@@ -1,0 +1,67 @@
+@import '@fontsource-variable/fraunces/full.css';
+@import '@fontsource-variable/fraunces/full-italic.css';
+@import '@fontsource-variable/instrument-sans';
+@import '@fontsource-variable/jetbrains-mono';
+@import '@fontsource-variable/caveat';
+
+.font-display {
+  font-family: var(--font-display);
+  font-variation-settings:
+    'opsz' 144,
+    'SOFT' 30,
+    'WONK' 1;
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.font-hand {
+  font-family: var(--font-hand);
+}
+
+.headline-hero {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 10.5vw, 11rem);
+  font-weight: 350;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  font-variation-settings:
+    'opsz' 144,
+    'SOFT' 25,
+    'WONK' 1;
+  color: var(--snow);
+}
+
+.headline-chapter {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 8.5vw, 8.5rem);
+  font-weight: 360;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  font-variation-settings:
+    'opsz' 120,
+    'SOFT' 20,
+    'WONK' 1;
+  color: var(--snow);
+}
+
+@media (max-width: 480px) {
+  .headline-hero {
+    font-size: clamp(2.85rem, 13vw, 4.25rem);
+    line-height: 0.96;
+  }
+
+  .headline-chapter {
+    font-size: clamp(2.5rem, 11vw, 3.75rem);
+    line-height: 1.06;
+  }
+}

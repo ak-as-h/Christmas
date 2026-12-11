@@ -1,0 +1,40 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0.65rem;
+  border: 1px solid var(--frost-faint);
+  border-radius: 999px;
+  color: var(--frost);
+  background: rgba(11, 26, 20, 0.55);
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  color: var(--candle);
+  border-color: var(--candle);
+}
+
+.button[aria-pressed='true'] {
+  color: var(--candle);
+  border-color: rgba(232, 176, 75, 0.55);
+}
+
+.bell {
+  display: block;
+}
+
+.active {
+  filter: drop-shadow(0 0 6px var(--candle-glow));
+}
+
+.state {
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+}

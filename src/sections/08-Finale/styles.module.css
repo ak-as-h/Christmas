@@ -1,0 +1,68 @@
+.footer {
+  position: relative;
+  min-height: 75vh;
+  padding: clamp(5rem, 11vh, 8rem) var(--gutter) 4rem;
+  background: linear-gradient(to bottom, transparent 0%, var(--ink) 20%);
+  display: grid;
+  place-items: center;
+  z-index: 12;
+}
+
+.inner {
+  width: 100%;
+  max-width: var(--content-max);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2rem;
+}
+
+.calligraphy {
+  width: min(92vw, 56rem);
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 0 18px rgba(232, 176, 75, 0.24));
+}
+
+.countdownRow {
+  padding-top: 0.5rem;
+}
+
+.signature {
+  color: var(--frost);
+  font-size: 0.72rem;
+}
+
+.footerControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-top: 0.75rem;
+}
+
+.motionToggle {
+  min-height: 44px;
+  padding: 0 1.1rem;
+  border: 1px solid var(--frost-faint);
+  border-radius: 999px;
+  color: var(--snow);
+  background: rgba(18, 38, 29, 0.65);
+  transition:
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.motionToggle:hover,
+.motionToggle:focus-visible,
+.motionToggle[aria-pressed='true'] {
+  border-color: var(--candle);
+  color: var(--candle);
+}
+
+.statusBadge {
+  color: var(--frost-muted);
+  font-size: 0.65rem;
+}

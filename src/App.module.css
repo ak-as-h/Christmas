@@ -1,0 +1,83 @@
+.root {
+  position: relative;
+  min-height: 100vh;
+  background: radial-gradient(circle at 72% 35%, rgba(14, 26, 43, 0.92), var(--ink) 65%);
+}
+
+.main {
+  position: relative;
+  z-index: var(--z-chapters);
+}
+
+.hero {
+  min-height: 100vh;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: clamp(5.5rem, 11vh, 7.5rem) var(--gutter) 4rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: 2rem;
+}
+
+.copyCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.kicker {
+  color: var(--frost);
+}
+
+.line {
+  display: block;
+}
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 0.75rem;
+}
+
+.viewCol {
+  position: relative;
+  width: 100%;
+  height: clamp(20rem, 56vh, 38rem);
+}
+
+.view {
+  width: 100%;
+  height: 100%;
+}
+
+.nextSection {
+  min-height: 90vh;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 6rem var(--gutter);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.lead {
+  max-width: 34rem;
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+  color: var(--frost);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 4.75rem;
+  }
+
+  .viewCol {
+    order: -1;
+    height: 18rem;
+  }
+}

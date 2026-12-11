@@ -1,0 +1,61 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-preloader);
+  background-color: var(--ink);
+  display: grid;
+  place-items: center;
+  clip-path: circle(150% at 50% 45%);
+  will-change: clip-path, opacity;
+}
+
+.center {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.wipeGlow {
+  position: absolute;
+  width: 68px;
+  height: 68px;
+  top: 22px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(243, 237, 226, 0.92) 0%,
+    rgba(232, 176, 75, 0.65) 45%,
+    rgba(232, 176, 75, 0) 75%
+  );
+  filter: blur(8px);
+  pointer-events: none;
+  opacity: 0.45;
+  will-change: transform, opacity;
+}
+
+.candleSvg {
+  position: relative;
+  z-index: 1;
+}
+
+.bottom {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  bottom: clamp(1.5rem, 4vh, 2.75rem);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.label {
+  color: var(--frost);
+}
+
+.counter {
+  color: var(--candle);
+  font-size: 1rem;
+  letter-spacing: 0.14em;
+  font-variant-numeric: tabular-nums;
+}
